@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "ibisoffice": {
+      "command": "node",
+      "args": [
+        "C:/wk/ibis-mcp-bridge.js",
+        "C:/wk/ibisOffice/ibisOffice-mcp.exe",
+        "--allow-dir",
+        "C:/wk/docs"
+      ],
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
